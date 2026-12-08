@@ -1,0 +1,11 @@
+{
+    "scope": "x_2325624_triskapi",
+    "scopeId": "f089300183415f10383ac7c6feaad3c0",
+    "name": "My Travel Connector for Travel Risk API",
+    "tsconfigPath": "./src/server/tsconfig.json",
+    "licensing": {
+        "enforceLicense": "none"
+    },
+    "description": "Integration for My Travel app to ingest country risk scores from Travel Risk API (https://travelriskapi.com)",
+    "ideCreated": "IDE"
+}

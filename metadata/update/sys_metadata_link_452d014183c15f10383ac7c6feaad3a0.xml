@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>c657c54983815f10383ac7c6feaad369</documentkey>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="My Travel" source="x_2325624_mytravel">46b1d7b483f0d310383ac7c6feaad3db</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 10:11:52</sys_created_on>
+        <sys_id>c657c54983815f10383ac7c6feaad369</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="My Travel Connector for Travel Risk API" source="x_2325624_triskapi">f089300183415f10383ac7c6feaad3c0</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 10:11:52</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>
+]]></payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 10:37:12</sys_created_on>
+        <sys_id>452d014183c15f10383ac7c6feaad3a0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Created 2026-12-07 02:11:52</sys_name>
+        <sys_package display_value="My Travel Connector for Travel Risk API" source="x_2325624_triskapi">f089300183415f10383ac7c6feaad3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="My Travel Connector for Travel Risk API">f089300183415f10383ac7c6feaad3c0</sys_scope>
+        <sys_update_name>sys_metadata_link_452d014183c15f10383ac7c6feaad3a0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 10:37:12</sys_updated_on>
+        <tablename>sys_package_dependency_m2m</tablename>
+    </sys_metadata_link>
+</record_update>
